@@ -2,15 +2,15 @@
   "id": "/jarvis/",
   "name": "Jarvis",
   "short_name": "Jarvis",
-  "description": "Assistente vocale per topografia, disegno tecnico e CAD.",
+  "description": "Jarvis, assistente vocale.",
   "lang": "it",
   "dir": "ltr",
   "start_url": "/jarvis/",
   "scope": "/jarvis/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#03060c",
-  "theme_color": "#031018",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
     {
       "src": "/jarvis/icons/icon-192.png",
