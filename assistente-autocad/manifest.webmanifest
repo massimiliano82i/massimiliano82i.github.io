@@ -1,0 +1,20 @@
+{
+  "name": "Assistente AutoCAD",
+  "short_name": "AutoCAD",
+  "description": "Domande su AutoCAD per chi studia da geometra. Risposte in italiano, sul telefono o sul computer, senza account.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#1e4d78",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
