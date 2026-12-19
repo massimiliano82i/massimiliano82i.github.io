@@ -25,6 +25,14 @@ jobs:
             git rm -q jarvis.b64
             changed=1
           fi
+          if [ -f aa-parts/READY ]; then
+            cat aa-parts/part.* | base64 -d > /tmp/aa.tgz
+            echo "$(cat aa-parts/READY)  /tmp/aa.tgz" | sha256sum -c -
+            rm -rf assistente-autocad && mkdir assistente-autocad
+            tar xzf /tmp/aa.tgz -C assistente-autocad
+            git rm -rq aa-parts
+            changed=1
+          fi
           if [ "$changed" = 1 ]; then
             git add -A
             git config user.name "github-actions"
