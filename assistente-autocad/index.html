@@ -3,8 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#1e4d78" />
-    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#060913" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var saved = localStorage.getItem("assistente-tema");
+        var theme = saved === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? "#060913" : "#F5F5F7");
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
     <meta name="description" content="Domande su AutoCAD per chi studia da geometra. Risposte in italiano, sul telefono o sul computer, senza account." />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -14,8 +24,9 @@
     <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./icons/icon.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-Bk1v1iK3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CjjHo_bj.css">
+    <script type="module" crossorigin src="./assets/index-B0GGUQ9Y.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DzwC5Etg.css">
   </head>
   <body>
     <div id="app"></div>
